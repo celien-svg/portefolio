@@ -33,6 +33,11 @@ Elle inclut la programmation en C, C++, JavaScript, Vue.js, ainsi que la créati
                 title: "SAE Web",
                 description: "Projet web complet en HTML/CSS/JS réalisé en équipe.",
                 link: "https://github.com/celien-svg/sae_web"
+            },
+            {
+                title: "application de controle visuele d'ordinateur",
+                description: "Application de controle visuele d'ordinateur en python avec un vll  d'integré pour la comparaison d'images. réalisé en équipe de 4 .",
+                link: "https://github.com/celien-svg/saeia"
             }
         ]
     },
